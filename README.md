@@ -1,7 +1,7 @@
 # SVDL scripts: Python and OpenCV steps for surgical video de-identification
 
-<!-- After the first push to GitHub, replace OWNER/REPO in both badges (see "Badges" below). -->
-[![tests](https://github.com/OWNER/REPO/actions/workflows/tests.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/tests.yml)
+<!-- After Zenodo assigns the DOI, replace ZENODO_DOI in the DOI badge (see "Badges" below). -->
+[![tests](https://github.com/Veentraa/svdl-scripts/actions/workflows/tests.yml/badge.svg)](https://github.com/Veentraa/svdl-scripts/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/ZENODO_DOI.svg)](https://doi.org/ZENODO_DOI)
 
 Minimal scripts for the traditional (manual-tier) workflow described in *De-identifying Robotic Surgery Video for Research: A Practitioner Case Study*, which proposes the Surgical Video De-identification Lifecycle (SVDL). The scripts:
@@ -26,7 +26,7 @@ Minimal scripts for the traditional (manual-tier) workflow described in *De-iden
 
 ## Requirements
 
-- Python 3.9 or later.
+- Python 3.10 or later.
 - `pip install -r requirements.txt` (OpenCV and numpy)
 
 ## Quick demo (synthetic video, about a minute)
@@ -94,11 +94,11 @@ The 23 tests build synthetic videos and check the following:
 - source names never reach the record, and existing outputs are not overwritten;
 - the demo runs end to end.
 
-GitHub Actions runs them on Linux, macOS and Windows with Python 3.9 and 3.12.
+GitHub Actions runs them on Linux, macOS and Windows with Python 3.10 and 3.13.
 
 ## Badges
 
-After the repository is on GitHub, replace `OWNER/REPO` in the tests badge with your GitHub user name and repository name. After Zenodo assigns the DOI, replace `ZENODO_DOI` in the DOI badge, for example `10.5281/zenodo.1234567`.
+After Zenodo assigns the DOI, replace `ZENODO_DOI` in the DOI badge, for example `10.5281/zenodo.1234567`.
 
 ## Licence and citation
 

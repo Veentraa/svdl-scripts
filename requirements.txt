@@ -1,4 +1,4 @@
-# Tested with Python 3.9 and 3.12; most recently with opencv-python-headless 5.1.0.95 and numpy 2.5.5.
+# Tested locally with Python 3.12; GitHub Actions runs the tests with Python 3.10 and 3.13; most recently with opencv-python-headless 5.1.0.95 and numpy 2.5.5.
 # Use opencv-python instead of the headless build if you want OpenCV's own image windows.
 opencv-python-headless>=4.8
 numpy>=1.23

@@ -24,7 +24,7 @@ Commands
 
 Images made by sheet, preview and frame may show identifiers: keep them with the originals.
 
-Requirements: Python 3.9+, opencv-python (or opencv-python-headless) and numpy. Licence: MIT.
+Requirements: Python 3.10+, opencv-python (or opencv-python-headless) and numpy. Licence: MIT.
 """
 
 import argparse
