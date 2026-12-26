@@ -1,6 +1,7 @@
 # SVDL scripts: Python and OpenCV steps for surgical video de-identification
 
 [![tests](https://github.com/Veentraa/svdl-scripts/actions/workflows/tests.yml/badge.svg?event=push)](https://github.com/Veentraa/svdl-scripts/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25668532.svg)](https://doi.org/10.5281/zenodo.25668532)
 
 Minimal scripts for the traditional (manual-tier) workflow described in *De-identifying Robotic Surgery Video for Research: A Practitioner Case Study*, which proposes the Surgical Video De-identification Lifecycle (SVDL). The scripts:
 
@@ -96,4 +97,4 @@ GitHub Actions runs them on Linux, macOS and Windows with Python 3.10 and 3.13.
 
 ## Licence and citation
 
-MIT (see `LICENSE`). Cite the archived version through `CITATION.cff`.
+MIT (see `LICENSE`). Cite the archived version: v1.0.0 is https://doi.org/10.5281/zenodo.25668533 (all versions: https://doi.org/10.5281/zenodo.25668532). Details are in `CITATION.cff`.
