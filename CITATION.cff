@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SVDL scripts: Python and OpenCV steps for surgical video de-identification"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: "Kumar"
+    given-names: "Ekula Praveen"
+    orcid: "https://orcid.org/0009-0008-3350-6485"
+# doi: "[Zenodo DOI to be assigned]"
+# date-released: "[release date]"
+keywords:
+  - de-identification
+  - surgical video
+  - HIPAA
+  - privacy

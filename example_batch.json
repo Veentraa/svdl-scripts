@@ -1,0 +1,23 @@
+{
+  "masks": [[0, 0, 640, 60], [1500, 980, 420, 100]],
+  "width": 1280,
+  "output_dir": "out",
+  "jobs": [
+    {
+      "inputs": ["source/rec_a_part1.mp4", "source/rec_a_part2.mp4"],
+      "code": "SVDL-0001",
+      "remove": [["00:00:00", "00:00:45"]]
+    },
+    {
+      "inputs": ["source/rec_b.mp4"],
+      "code": "SVDL-0002",
+      "remove": [["00:00:00", "00:01:10"], ["00:38:20", "00:38:50"]]
+    },
+    {
+      "inputs": ["source/rec_c.mp4"],
+      "code": "SVDL-0003",
+      "masks": [[0, 0, 700, 70]],
+      "remove": []
+    }
+  ]
+}

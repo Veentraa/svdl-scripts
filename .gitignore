@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+demo_output/
+out/
+# never commit recordings or review images
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.png
